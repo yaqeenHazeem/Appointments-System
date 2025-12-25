@@ -1,0 +1,27 @@
+/* Card responsive */
+.responsive-card { width: 100%; max-width: 450px; padding: 2rem; }
+.step-icon { font-size: 40px; }
+
+@media (max-width: 576px) {
+  .step-icon { font-size: 35px; }
+  .btn { font-size: 0.9rem; }
+  .form-label { font-size: 0.95rem; }
+}
+
+/* Animations */
+.animate-fade { animation: fadeIn 0.5s ease-in-out; }
+@keyframes fadeIn { from {opacity:0; transform: translateY(10px);} to {opacity:1; transform: translateY(0);} }
+.animate-card { animation: slideUp 0.5s ease-in-out; }
+@keyframes slideUp { from {opacity:0; transform: translateY(20px);} to {opacity:1; transform: translateY(0);} }
+
+/* Hover Effects */
+.btn-hover:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: 0.3s; }
+.hover-input:focus { border-color: #0d6efd; box-shadow: 0 0 5px rgba(13,110,253,0.5); transition: 0.3s; }
+
+/* Progress bar animation */
+.progress-animated { transition: width 0.5s ease-in-out; }
+
+/* Dark Mode */
+.dark-card { background: #1e1e2f; color: #f0f0f0; }
+.bg-dark { background: linear-gradient(135deg, #2c3e50, #228696); }
+.bg-light { background: linear-gradient(135deg, #fdfbfb, #428eb4); }
